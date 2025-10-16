@@ -347,6 +347,10 @@ ASALocalRun/
 # MFractors (Xamarin productivity tool) working folder
 .mfractor/
 
+.env
+.env.*
+*.env
+
 # Local History for Visual Studio
 .localhistory/
 
